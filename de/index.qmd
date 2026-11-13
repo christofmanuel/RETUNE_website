@@ -38,7 +38,7 @@ Die Studienteilnehmer können sich für eines der Produkte entscheiden und erhal
 
 Die RETUNE-Studie wird in den folgenden Spitälern durchgeführt:
 
-- Universitätsspital Basel (aktiv)
+- Universitätsspital Basel (abgeschlossen)
 
 - Universitätsspital Bern (aktiv)
 
@@ -51,6 +51,8 @@ Die RETUNE-Studie wird in den folgenden Spitälern durchgeführt:
 - Universitätsspital Genf (aktiv)
 
 - Kantonsspital Aarau (aktiv)
+
+- Spitalzentrum Biel (aktiv)
 
 
 <p> </p>

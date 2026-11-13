@@ -39,7 +39,7 @@ Les participants à l'étude peuvent choisir l'un des produits et recevoir le pr
 
 L'étude RETUNE sera menée dans les hôpitaux suivants:
 
-- Hôpital universitaire de Bâle (en cours)
+- Hôpital universitaire de Bâle (Terminé)
 
 - Hôpital universitaire de Berne (en cours)
 
@@ -52,6 +52,8 @@ L'étude RETUNE sera menée dans les hôpitaux suivants:
 - Hôpital universitaire de Genève (en cours)
 
 - Hôpital cantonal de Aarau (en cours)
+
+- Centre hospitalier Bienne (en cours)
 
 <p> </p>
 
